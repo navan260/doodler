@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Collaborative Drawing Board</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+    </style>
+</head>
+<body>
+    <div id="palette">
+        <div class="actions">
+            <button onclick="downloadCanvas()">Download</button>
+            <button id="clear" onclick="clearCanvas()">Clear board</button>
+        </div>
+    </div>
+    <canvas id="board"></canvas>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
