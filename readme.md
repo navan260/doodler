@@ -59,9 +59,6 @@ Collaborative Drawing Board
 - The color palette and background can be customized in `public/style.css` and `public/script.js`.
 - The server logic can be extended for authentication, saving drawings, etc.
 
-## License
-This project is licensed under the ISC License.
-
 ---
 
 For any questions or contributions, feel free to open an issue or pull request.
